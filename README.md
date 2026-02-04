@@ -1,4 +1,4 @@
-# 🎵 audio_nikal_bot
+# 🎵 Audio-Nikal-Bot
 
 A lightweight **Telegram automation bot** for downloading, trimming, and delivering audio or video files directly to a Telegram chat.
 
@@ -92,4 +92,5 @@ pip install yt-dlp
 ---
 
 
-> Updated to remove hard-coded secrets and improve deployment security.
+
+> This project was built in **2022**, during my **early development career**
